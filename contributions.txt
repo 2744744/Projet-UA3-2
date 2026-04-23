@@ -1,0 +1,37 @@
+===================================================
+  FICHIER DE CONTRIBUTIONS — Projet 2
+  Analyse de texte simple
+===================================================
+
+--- [Prénom Nom 1] ---
+Fichier : WordFrequency.java
+        : TextAnalyzer.java
+Tâches  :
+  - Création de la classe modèle WordFrequency (attributs, compareTo, toString)
+  - Implémentation de TextAnalyzer : lecture du fichier, nettoyage des mots,
+    comptage via HashMap, tri et retour des mots les plus fréquents
+  - Gestion des cas limites (mots vides, mots d'un caractère)
+
+--- [Prénom Nom 2] ---
+Fichier : StopwordFilter.java
+        : Main.java
+Tâches  :
+  - Implémentation de StopwordFilter : chargement depuis fichier, HashSet,
+    méthode estStopword()
+  - Implémentation de Main : validation des arguments, gestion des erreurs,
+    affichage formaté des résultats en console
+
+--- [Prénom Nom 3] ---
+Fichier : Exporter.java
+        : data/texte.txt
+        : data/stopwords.txt
+Tâches  :
+  - Implémentation du BONUS : Exporter.java (export TXT et CSV)
+  - Création du fichier texte d'exemple pour les tests
+  - Création du fichier de stopwords français
+  - Tests du programme complet et débogage
+
+===================================================
+Note : chaque membre a également participé à la
+rédaction du README.md et aux tests globaux.
+===================================================
